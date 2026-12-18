@@ -1,0 +1,89 @@
+{
+  "fotos": {
+    "origem": "Instagram oficial da casa: https://www.instagram.com/bomgostoofc_/ (baixadas em 15/12/2026, a pedido do usuário EngenhoSoft)",
+    "autorizacao": "Uso das fotos do Instagram autorizado pelo usuário (EngenhoSoft) em 15/12/2026.",
+    "originais": "assets/insta-raw/ (intactos; nome = bg-<índice>-<código do post>.jpg)",
+    "recortes": {
+      "img/fachada.jpg": "https://www.instagram.com/reel/C6RJHe5utMV/",
+      "img/salao.jpg": "https://www.instagram.com/reel/C9KeCA1OlyU/",
+      "img/balcao.jpg": "https://www.instagram.com/p/C1eioP4OefL/",
+      "img/almoco-2.jpg": "https://www.instagram.com/reel/C3VNmNvuUmJ/",
+      "img/pastel.jpg": "https://www.instagram.com/p/C3dXr7VuZik/",
+      "img/conveniencia.jpg": "https://www.instagram.com/p/C2A_yjQpBr6/",
+      "img/cafe.jpg": "https://www.instagram.com/p/C0bpBzCuwxh/",
+      "img/infantil.jpg": "https://www.instagram.com/p/C0_46vbu7Op/",
+      "img/conv-castanha.jpg": "post do Instagram @bomgostoofc_ (insta-raw índice 33)",
+      "img/conv-pringles.jpg": "post do Instagram @bomgostoofc_ (insta-raw índice 32)",
+      "img/almoco-buffet.jpg": "post do Instagram @bomgostoofc_ (insta-raw índice 60)"
+    },
+    "menu": {
+      "pasta": "img/menu/",
+      "origem": "posts do Instagram @bomgostoofc_ (bg-<índice>-<código>.jpg em insta-raw)",
+      "itens": {
+        "donuts": "05",
+        "nega-maluca": "09",
+        "sopa-carne": "19",
+        "caldo-carne": "08",
+        "pudim": "59",
+        "pudim-chocolate": "31",
+        "pastel-queijo": "45",
+        "pastel-camarao": "28",
+        "lanchao": "50",
+        "quibe": "39",
+        "pao-de-queijo": "27",
+        "energeticos": "55",
+        "sucos": "35",
+        "bolo-mesclado": "44",
+        "coxinha": "56",
+        "farofa-carne": "48",
+        "enrolado-salsicha": "53",
+        "bolo-recheado": "09",
+        "combo-pastel-coca": "28"
+      }
+    },
+    "logo": "img/logo-bomgosto.jpg: logo oficial com mascote, de foto publicada no perfil da casa no Google Maps (jul/2023, original em maps-raw/logo-oficial.jpg); fundo cinza clareado. Pedir o arquivo vetorial ao dono.",
+    "recortes_sem_texto_v4": {
+      "img/menu/combo-cafe.jpg": "recorte de insta-raw bg-62 (sem o texto do post)",
+      "img/menu/combo-pastel.jpg": "recorte de insta-raw bg-28 (sem o texto do post)",
+      "img/menu/lanchao-limpo.jpg": "recorte de insta-raw bg-50 (sem marca d'água)",
+      "img/salao-limpo.jpg": "recorte de insta-raw bg-01; letras de um quadro decorativo cobertas com a textura vizinha",
+      "stock/img/esfirra.webp": "recorte de stock/img/esfirra-bandeja.webp (Pixabay 1968008)",
+      "stock/img/whey-shake.webp": "Pixabay 642121, lateral cortada para tirar rótulo"
+    },
+    "nota_v4": "Fotos com texto ou marca d'água (quibe, enrolado, energéticos, almoço, castanha, salão, infantil, fachada na capa) foram trocadas por recortes limpos ou fotos do Pixabay; ver assets/stock/SOURCES.json."
+  },
+  "fontes_tipograficas": [
+    {
+      "nome": "Fraunces",
+      "origem": "Google Fonts",
+      "licenca": "SIL Open Font License 1.1"
+    },
+    {
+      "nome": "Barlow",
+      "origem": "https://fonts.google.com/specimen/Barlow",
+      "licenca": "SIL Open Font License 1.1"
+    }
+  ],
+  "dados_do_negocio": "Google e Instagram, 15/12/2026: endereço, telefone, nota, horários, serviços, itens e preços. 'Sua parada obrigatória', 'O almoço tradicional da família paraense' e 'Espaço recreativo infantil' vêm de legendas/posts do próprio Instagram.",
+  "fotos_banco_gratuito": "assets/stock/SOURCES.json (Pixabay Content License e Unsplash License; 49 fotos)",
+  "cardapio": "Itens: destaque Cardápio do Instagram (insta-raw/bg-cardapio-*.jpg) + quadro de preços do Google Maps.",
+  "precos": "Quadro de preços da lanchonete, foto de jan/2026 no Google Maps: assets/maps-raw/quadro-precos-2026-01.jpg. Itens fora do quadro: ver PRECOS-A-CONFIRMAR.md.",
+  "fotos_google_maps": {
+    "aviso": "Fotos de terceiros publicadas no Google Maps. OK para a prévia; antes de publicar, trocar por fotos da casa ou obter autorização.",
+    "maps-raw/logo-oficial.jpg": "Foto do perfil da casa no Google Maps (jul/2023)",
+    "maps-raw/quadro-precos-2026-01.jpg": "Foto de usuário do Google Maps ('Sr. Martins'), jan/2026: quadro de preços",
+    "maps-raw/fachada-21.jpg": "Foto de usuário do Google Maps, autor não identificado",
+    "maps-raw/fachada-0.jpg": "Foto do Google Maps por Raul Albuquerque, abr/2022",
+    "img/fachada-capa.jpg": "Recorte de maps-raw/fachada-21.jpg (capa do site)"
+  },
+  "codigo": [
+    {
+      "arquivo": "js/qrcode.js",
+      "pacote": "qrcode-generator 2.0.4 (npm)",
+      "autor": "Kazuhiko Arase",
+      "licenca": "MIT",
+      "repo": "https://github.com/kazuhikoarase/qrcode-generator",
+      "uso": "gera os QR Codes do painel da TV (/tv/) e da página de impressão (/imprimir/)"
+    }
+  ]
+}

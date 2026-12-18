@@ -1,0 +1,596 @@
+[
+  {
+    "file": "img/enrolado-qp.webp",
+    "provider": "pixabay",
+    "id": "712667",
+    "source": "https://pixabay.com/photos/pizza-rolls-baked-food-pizza-rolls-712667/",
+    "author": "Wow_Pho",
+    "license": "Pixabay Content License (free commercial use)",
+    "downloaded": "2026-12-15"
+  },
+  {
+    "file": "img/empada.webp",
+    "provider": "pixabay",
+    "id": "4083728",
+    "source": "https://pixabay.com/photos/background-white-brazilian-wooden-4083728/",
+    "author": "jaziaraujo",
+    "license": "Pixabay Content License (free commercial use)",
+    "downloaded": "2026-12-15"
+  },
+  {
+    "file": "img/esfirra.webp",
+    "provider": "pixabay",
+    "id": "1968008",
+    "source": "https://pixabay.com/photos/esfiha-food-pizza-1968008/",
+    "author": "robertokabana",
+    "license": "Pixabay Content License (free commercial use)",
+    "downloaded": "2026-12-15"
+  },
+  {
+    "file": "img/folheado.webp",
+    "provider": "unsplash",
+    "id": "5C0ev9m9lbo",
+    "source": "https://unsplash.com/photos/a-black-plate-topped-with-pastries-on-top-of-a-table-5C0ev9m9lbo",
+    "author": "Mia Truong",
+    "license": "Unsplash License (free use; attribution appreciated; trigger download endpoint)",
+    "downloaded": "2026-12-15"
+  },
+  {
+    "file": "img/pao-ovo.webp",
+    "provider": "pixabay",
+    "id": "2202354",
+    "source": "https://pixabay.com/photos/food-eat-diet-diner-bacon-egg-2202354/",
+    "author": "WikimediaImages",
+    "license": "Pixabay Content License (free commercial use)",
+    "downloaded": "2026-12-15"
+  },
+  {
+    "file": "img/croissant.webp",
+    "provider": "pixabay",
+    "id": "1284438",
+    "source": "https://pixabay.com/photos/bread-croissant-morning-puff-paste-1284438/",
+    "author": "Pexels",
+    "license": "Pixabay Content License (free commercial use)",
+    "downloaded": "2026-12-15"
+  },
+  {
+    "file": "img/pao-rosa.webp",
+    "provider": "pixabay",
+    "id": "5923408",
+    "source": "https://pixabay.com/photos/brioche-bread-food-snack-pastry-5923408/",
+    "author": "RitaE",
+    "license": "Pixabay Content License (free commercial use)",
+    "downloaded": "2026-12-15"
+  },
+  {
+    "file": "img/arroz-galinha.webp",
+    "provider": "unsplash",
+    "id": "DqnkZIUL3e4",
+    "source": "https://unsplash.com/photos/a-bowl-of-food-on-a-wooden-board-DqnkZIUL3e4",
+    "author": "Huyen Bui",
+    "license": "Unsplash License (free use; attribution appreciated; trigger download endpoint)",
+    "downloaded": "2026-12-15"
+  },
+  {
+    "file": "img/bolo-simples.webp",
+    "provider": "pixabay",
+    "id": "5251207",
+    "source": "https://pixabay.com/photos/cakes-sponge-cake-box-cake-5251207/",
+    "author": "congerdesign",
+    "license": "Pixabay Content License (free commercial use)",
+    "downloaded": "2026-12-15"
+  },
+  {
+    "file": "img/bolo-leite.webp",
+    "provider": "pixabay",
+    "id": "5251204",
+    "source": "https://pixabay.com/photos/cakes-sponge-cake-box-cake-5251204/",
+    "author": "congerdesign",
+    "license": "Pixabay Content License (free commercial use)",
+    "downloaded": "2026-12-15"
+  },
+  {
+    "file": "img/bolo-cenoura.webp",
+    "provider": "unsplash",
+    "id": "xw9d1lm8M_M",
+    "source": "https://unsplash.com/photos/a-cake-with-chocolate-frosting-xw9d1lm8M_M",
+    "author": "Fernando Stahelin",
+    "license": "Unsplash License (free use; attribution appreciated; trigger download endpoint)",
+    "downloaded": "2026-12-15"
+  },
+  {
+    "file": "img/bolo-milho.webp",
+    "provider": "pixabay",
+    "id": "8274419",
+    "source": "https://pixabay.com/photos/lemon-cake-cake-dessert-lemon-8274419/",
+    "author": "TheDesignLady87",
+    "license": "Pixabay Content License (free commercial use)",
+    "downloaded": "2026-12-15"
+  },
+  {
+    "file": "img/formigueiro.webp",
+    "provider": "pixabay",
+    "id": "727854",
+    "source": "https://pixabay.com/photos/cake-sweet-food-bakery-dessert-727854/",
+    "author": "TesaPhotography",
+    "license": "Pixabay Content License (free commercial use)",
+    "downloaded": "2026-12-15"
+  },
+  {
+    "file": "img/torta-salgada.webp",
+    "provider": "unsplash",
+    "id": "rH9wHoLHulg",
+    "source": "https://unsplash.com/photos/a-delicious-slice-of-apple-pie-rH9wHoLHulg",
+    "author": "Brian Kairuz",
+    "license": "Unsplash License (free use; attribution appreciated; trigger download endpoint)",
+    "downloaded": "2026-12-15"
+  },
+  {
+    "file": "img/pave.webp",
+    "provider": "pixabay",
+    "id": "393496",
+    "source": "https://pixabay.com/photos/dessert-strawberries-cereal-yummy-393496/",
+    "author": "real-napster",
+    "license": "Pixabay Content License (free commercial use)",
+    "downloaded": "2026-12-15"
+  },
+  {
+    "file": "img/nega-maluca.webp",
+    "provider": "pixabay",
+    "id": "1850011",
+    "source": "https://pixabay.com/photos/cake-chocolate-chocolate-cake-1850011/",
+    "author": "Pexels",
+    "license": "Pixabay Content License (free commercial use)",
+    "downloaded": "2026-12-15"
+  },
+  {
+    "file": "img/bolo-pote.webp",
+    "provider": "unsplash",
+    "id": "qWBZqurT950",
+    "source": "https://unsplash.com/photos/brown-and-black-chocolate-cake-qWBZqurT950",
+    "author": "Rakesh Sitnoor",
+    "license": "Unsplash License (free use; attribution appreciated; trigger download endpoint)",
+    "downloaded": "2026-12-15"
+  },
+  {
+    "file": "img/bolo-podre.webp",
+    "provider": "pixabay",
+    "id": "936498",
+    "source": "https://pixabay.com/photos/cake-cassava-support-food-desert-936498/",
+    "author": "VetoNogueira",
+    "license": "Pixabay Content License (free commercial use)",
+    "downloaded": "2026-12-15"
+  },
+  {
+    "file": "img/taca-felicidade.webp",
+    "provider": "pixabay",
+    "id": "4454098",
+    "source": "https://pixabay.com/photos/sweets-cake-dessert-delicious-4454098/",
+    "author": "fumrin",
+    "license": "Pixabay Content License (free commercial use)",
+    "downloaded": "2026-12-15"
+  },
+  {
+    "file": "img/agua.webp",
+    "provider": "unsplash",
+    "id": "edBR3b2JAuA",
+    "source": "https://unsplash.com/photos/clear-plastic-bottle-on-white-table-edBR3b2JAuA",
+    "author": "charlesdeluvio",
+    "license": "Unsplash License (free use; attribution appreciated; trigger download endpoint)",
+    "downloaded": "2026-12-15"
+  },
+  {
+    "file": "img/refri-lata.webp",
+    "provider": "pixabay",
+    "id": "6074749",
+    "source": "https://pixabay.com/photos/beverages-sparkling-wine-drink-wet-6074749/",
+    "author": "Anrita1705",
+    "license": "Pixabay Content License (free commercial use)",
+    "downloaded": "2026-12-15"
+  },
+  {
+    "file": "img/iogurte.webp",
+    "provider": "pixabay",
+    "id": "670344",
+    "source": "https://pixabay.com/photos/yoghurt-strawberry-composition-670344/",
+    "author": "Flachovatereza",
+    "license": "Pixabay Content License (free commercial use)",
+    "downloaded": "2026-12-15"
+  },
+  {
+    "file": "img/suco-caixa.webp",
+    "provider": "unsplash",
+    "id": "j4ZDSy4svWY",
+    "source": "https://unsplash.com/photos/a-box-of-cookies-sitting-on-top-of-a-table-j4ZDSy4svWY",
+    "author": "Gourmet Lenz",
+    "license": "Unsplash License (free use; attribution appreciated; trigger download endpoint)",
+    "downloaded": "2026-12-15"
+  },
+  {
+    "file": "img/suco-laranja.webp",
+    "provider": "unsplash",
+    "id": "TmOGarNOGFs",
+    "source": "https://unsplash.com/photos/orange-juice-in-clear-drinking-glass-TmOGarNOGFs",
+    "author": "Mateusz Feliksik",
+    "license": "Unsplash License (free use; attribution appreciated; trigger download endpoint)",
+    "downloaded": "2026-12-15"
+  },
+  {
+    "file": "img/cafe.webp",
+    "provider": "pixabay",
+    "id": "2714970",
+    "source": "https://pixabay.com/photos/coffee-coffee-cup-cup-drink-beans-2714970/",
+    "author": "cocoparisienne",
+    "license": "Pixabay Content License (free commercial use)",
+    "downloaded": "2026-12-15"
+  },
+  {
+    "file": "img/cafe-leite.webp",
+    "provider": "pixabay",
+    "id": "563800",
+    "source": "https://pixabay.com/photos/coffee-milk-coffee-beans-563800/",
+    "author": "shixugang",
+    "license": "Pixabay Content License (free commercial use)",
+    "downloaded": "2026-12-15"
+  },
+  {
+    "file": "img/chocolate-quente.webp",
+    "provider": "unsplash",
+    "id": "NtmNhrdfs-o",
+    "source": "https://unsplash.com/photos/a-cup-of-hot-chocolate-with-marshmallows-on-a-saucer-NtmNhrdfs-o",
+    "author": "Elena Leya",
+    "license": "Unsplash License (free use; attribution appreciated; trigger download endpoint)",
+    "downloaded": "2026-12-15"
+  },
+  {
+    "file": "img/expresso.webp",
+    "provider": "unsplash",
+    "id": "dAYJfrtVjh0",
+    "source": "https://unsplash.com/photos/white-ceramic-cup-with-brown-liquid-dAYJfrtVjh0",
+    "author": "Nathan Dumlao",
+    "license": "Unsplash License (free use; attribution appreciated; trigger download endpoint)",
+    "downloaded": "2026-12-15"
+  },
+  {
+    "file": "img/leite.webp",
+    "provider": "unsplash",
+    "id": "p3ViLmVgVJ4",
+    "source": "https://unsplash.com/photos/clear-drinking-glass-with-white-liquid-p3ViLmVgVJ4",
+    "author": "Kim Leary",
+    "license": "Unsplash License (free use; attribution appreciated; trigger download endpoint)",
+    "downloaded": "2026-12-15"
+  },
+  {
+    "file": "img/h2o.webp",
+    "provider": "unsplash",
+    "id": "cTRfYn1-dHo",
+    "source": "https://unsplash.com/photos/topo-chico-bottle-on-white-surface-cTRfYn1-dHo",
+    "author": "Jonathan J. Castellon",
+    "license": "Unsplash License (free use; attribution appreciated; trigger download endpoint)",
+    "downloaded": "2026-12-15"
+  },
+  {
+    "file": "img/risole.webp",
+    "provider": "unsplash",
+    "id": "la8l6y8_AHg",
+    "source": "https://unsplash.com/photos/a-white-plate-topped-with-four-fried-food-items-la8l6y8_AHg",
+    "author": "Div",
+    "license": "Unsplash License (free use; attribution appreciated; trigger download endpoint)",
+    "downloaded": "2026-12-15"
+  },
+  {
+    "file": "img/unha-caranguejo.webp",
+    "provider": "unsplash",
+    "id": "__S2PQuHUjE",
+    "source": "https://unsplash.com/photos/two-fried-croquettes-on-a-white-plate-__S2PQuHUjE",
+    "author": "tommao wang",
+    "license": "Unsplash License (free use; attribution appreciated; trigger download endpoint)",
+    "downloaded": "2026-12-15"
+  },
+  {
+    "file": "img/pao-manteiga.webp",
+    "provider": "unsplash",
+    "id": "wlq1F_Hzz0g",
+    "source": "https://unsplash.com/photos/a-loaf-of-bread-sitting-on-top-of-a-cutting-board-wlq1F_Hzz0g",
+    "author": "Ilham Putra",
+    "license": "Unsplash License (free use; attribution appreciated; trigger download endpoint)",
+    "downloaded": "2026-12-15"
+  },
+  {
+    "file": "img/pao-queijo.webp",
+    "provider": "pixabay",
+    "id": "1331447",
+    "source": "https://pixabay.com/photos/open-sandwich-bread-bread-and-butter-1331447/",
+    "author": "andreas160578",
+    "license": "Pixabay Content License (free commercial use)",
+    "downloaded": "2026-12-15"
+  },
+  {
+    "file": "img/pao-queijo-ovo.webp",
+    "provider": "pixabay",
+    "id": "5243564",
+    "source": "https://pixabay.com/photos/loaf-occupied-snack-food-chunks-5243564/",
+    "author": "RitaE",
+    "license": "Pixabay Content License (free commercial use)",
+    "downloaded": "2026-12-15"
+  },
+  {
+    "file": "img/misto-quente.webp",
+    "provider": "unsplash",
+    "id": "ZB8NK8cB4EE",
+    "source": "https://unsplash.com/photos/bread-with-cheese-fillings-on-white-ceramic-plate-ZB8NK8cB4EE",
+    "author": "Pixzolo Photography",
+    "license": "Unsplash License (free use; attribution appreciated; trigger download endpoint)",
+    "downloaded": "2026-12-15"
+  },
+  {
+    "file": "img/misto-ovo.webp",
+    "provider": "unsplash",
+    "id": "VsaXdUF-fnE",
+    "source": "https://unsplash.com/photos/sliced-bread-on-plate-VsaXdUF-fnE",
+    "author": "Suea Sivilaisith",
+    "license": "Unsplash License (free use; attribution appreciated; trigger download endpoint)",
+    "downloaded": "2026-12-15"
+  },
+  {
+    "file": "img/orelha.webp",
+    "provider": "pixabay",
+    "id": "166918",
+    "source": "https://pixabay.com/photos/heart-cookies-biscuits-sugar-baked-166918/",
+    "author": "PDPics",
+    "license": "Pixabay Content License (free commercial use)",
+    "downloaded": "2026-12-15"
+  },
+  {
+    "file": "img/sonho.webp",
+    "provider": "pixabay",
+    "id": "3081959",
+    "source": "https://pixabay.com/photos/donut-food-yeast-dough-pastries-3081959/",
+    "author": "Couleur",
+    "license": "Pixabay Content License (free commercial use)",
+    "downloaded": "2026-12-15"
+  },
+  {
+    "file": "img/refri-garrafa.webp",
+    "provider": "pixabay",
+    "id": "2769457",
+    "source": "https://pixabay.com/photos/ice-cubes-glass-coke-coca-cola-2769457/",
+    "author": "AbsolutVision",
+    "license": "Pixabay Content License (free commercial use)",
+    "downloaded": "2026-12-15"
+  },
+  {
+    "file": "img/nescau.webp",
+    "provider": "pixabay",
+    "id": "1058197",
+    "source": "https://pixabay.com/photos/hot-chocolate-drink-dairy-winter-1058197/",
+    "author": "stevepb",
+    "license": "Pixabay Content License (free commercial use)",
+    "downloaded": "2026-12-15"
+  },
+  {
+    "file": "img/esfirra.webp",
+    "provider": "pixabay",
+    "id": "1968008",
+    "source": "https://pixabay.com/photos/esfiha-food-pizza-1968008/",
+    "author": "robertokabana",
+    "license": "Pixabay Content License (free commercial use)",
+    "downloaded": "2026-12-15"
+  },
+  {
+    "file": "img/piroski.webp",
+    "provider": "pixabay",
+    "id": "3667558",
+    "source": "https://pixabay.com/photos/potato-bread-snack-food-sandwich-3667558/",
+    "author": "Fooentes",
+    "license": "Pixabay Content License (free commercial use)",
+    "downloaded": "2026-12-15"
+  },
+  {
+    "file": "img/isotonico.webp",
+    "provider": "pixabay",
+    "id": "830374",
+    "source": "https://pixabay.com/photos/water-water-bottle-drink-sports-830374/",
+    "author": "926663",
+    "license": "Pixabay Content License (free commercial use)",
+    "downloaded": "2026-12-15"
+  },
+  {
+    "file": "img/whey.webp",
+    "provider": "pixabay",
+    "id": "677437",
+    "source": "https://pixabay.com/photos/shake-chocolate-banana-drink-677437/",
+    "author": "caro_oe92",
+    "license": "Pixabay Content License (free commercial use)",
+    "downloaded": "2026-12-15"
+  },
+  {
+    "file": "img/agua-coco.webp",
+    "provider": "pixabay",
+    "id": "607349",
+    "source": "https://pixabay.com/photos/poop-coconut-water-cocktail-607349/",
+    "author": "Gadini",
+    "license": "Pixabay Content License (free commercial use)",
+    "downloaded": "2026-12-15"
+  },
+  {
+    "file": "img/caldo-cana.webp",
+    "provider": "pixabay",
+    "id": "5388628",
+    "source": "https://pixabay.com/photos/sugarcane-sugarcane-juice-natural-5388628/",
+    "author": "WebTechExperts",
+    "license": "Pixabay Content License (free commercial use)",
+    "downloaded": "2026-12-15"
+  },
+  {
+    "file": "img/bolo-recheado.webp",
+    "provider": "pixabay",
+    "id": "1227842",
+    "source": "https://pixabay.com/photos/cake-cakes-cream-cake-cream-yummy-1227842/",
+    "author": "Couleur",
+    "license": "Pixabay Content License (free commercial use)",
+    "downloaded": "2026-12-15"
+  },
+  {
+    "file": "img/sanduiche-natural.webp",
+    "provider": "pixabay",
+    "id": "7009956",
+    "source": "https://pixabay.com/photos/toast-vegan-sandwich-vegan-breakfast-7009956/",
+    "author": "Heribertoaguirrefotograf",
+    "license": "Pixabay Content License (free commercial use)",
+    "downloaded": "2026-12-15"
+  },
+  {
+    "file": "assets/stock/img/quibe.webp",
+    "provider": "pixabay",
+    "id": "7414533",
+    "source": "https://pixabay.com/photos/kibbeh-platter-kibbeh-platter-7414533/",
+    "author": "2SIF",
+    "license": "Pixabay Content License (free commercial use)",
+    "downloaded": "2026-12-15"
+  },
+  {
+    "file": "assets/stock/img/enrolado-salsicha.webp",
+    "provider": "pixabay",
+    "id": "8208975",
+    "source": "https://pixabay.com/photos/hot-dogs-pigs-in-a-blanket-snack-8208975/",
+    "author": "SophiaMartin",
+    "license": "Pixabay Content License (free commercial use)",
+    "downloaded": "2026-12-15"
+  },
+  {
+    "file": "assets/stock/img/energetico-lata.webp",
+    "provider": "pixabay",
+    "id": "3301415",
+    "source": "https://pixabay.com/photos/red-bull-energy-drink-drink-3301415/",
+    "author": "Alexas_Fotos",
+    "license": "Pixabay Content License (free commercial use)",
+    "downloaded": "2026-12-15"
+  },
+  {
+    "file": "assets/stock/img/whey-shake.webp",
+    "provider": "pixabay",
+    "id": "642121",
+    "source": "https://pixabay.com/photos/drink-breakfast-almond-cacao-nibs-642121/",
+    "author": "Ska-te",
+    "license": "Pixabay Content License (free commercial use)",
+    "downloaded": "2026-12-15"
+  },
+  {
+    "file": "assets/stock/img/iogurte-pote.webp",
+    "provider": "pixabay",
+    "id": "7213407",
+    "source": "https://pixabay.com/photos/raspberries-yoghurt-food-dish-meal-7213407/",
+    "author": "Smacznadietetyka",
+    "license": "Pixabay Content License (free commercial use)",
+    "downloaded": "2026-12-15"
+  },
+  {
+    "file": "assets/stock/img/refri-copo.webp",
+    "provider": "pixabay",
+    "id": "462776",
+    "source": "https://pixabay.com/photos/drink-soda-glasses-can-beverage-462776/",
+    "author": "stevepb",
+    "license": "Pixabay Content License (free commercial use)",
+    "downloaded": "2026-12-15"
+  },
+  {
+    "file": "assets/stock/img/agua-copo.webp",
+    "provider": "pixabay",
+    "id": "2105213",
+    "source": "https://pixabay.com/photos/water-bottle-desire-mineral-water-2105213/",
+    "author": "jarmoluk",
+    "license": "Pixabay Content License (free commercial use)",
+    "downloaded": "2026-12-15"
+  },
+  {
+    "file": "assets/stock/img/h2oh.webp",
+    "provider": "pixabay",
+    "id": "1838772",
+    "source": "https://pixabay.com/photos/bottle-glass-water-brown-water-1838772/",
+    "author": "Pexels",
+    "license": "Pixabay Content License (free commercial use)",
+    "downloaded": "2026-12-15"
+  },
+  {
+    "file": "assets/stock/img/pao-manteiga.webp",
+    "provider": "pixabay",
+    "id": "9018777",
+    "source": "https://pixabay.com/photos/breakfast-rolls-pastry-morning-9018777/",
+    "author": "Effenbergerova",
+    "license": "Pixabay Content License (free commercial use)",
+    "downloaded": "2026-12-15"
+  },
+  {
+    "file": "assets/stock/img/castanha.webp",
+    "provider": "pixabay",
+    "id": "6582873",
+    "source": "https://pixabay.com/photos/brazil-nuts-brazil-nut-kernels-nuts-6582873/",
+    "author": "pictavio",
+    "license": "Pixabay Content License (free commercial use)",
+    "downloaded": "2026-12-15"
+  },
+  {
+    "file": "assets/stock/img/isotonico-garrafas.webp",
+    "provider": "pixabay",
+    "id": "415711",
+    "source": "https://pixabay.com/photos/drink-isotonic-drink-powerade-415711/",
+    "author": "kropekk_pl",
+    "license": "Pixabay Content License (free commercial use)",
+    "downloaded": "2026-12-15"
+  },
+  {
+    "file": "assets/stock/img/almoco-cubas.webp",
+    "provider": "pixabay",
+    "id": "2094459",
+    "source": "https://pixabay.com/photos/salad-bar-salad-buffet-salad-buffet-2094459/",
+    "author": "HNBS",
+    "license": "Pixabay Content License (free commercial use)",
+    "downloaded": "2026-12-15"
+  },
+  {
+    "file": "assets/stock/img/almoco-buffet.webp",
+    "provider": "pixabay",
+    "id": "4505965",
+    "source": "https://pixabay.com/photos/food-service-buffet-open-4505965/",
+    "author": "Engin_Akyurt",
+    "license": "Pixabay Content License (free commercial use)",
+    "downloaded": "2026-12-15"
+  },
+  {
+    "file": "assets/stock/img/esfirra-bandeja.webp",
+    "provider": "pixabay",
+    "id": "1968008",
+    "source": "https://pixabay.com/photos/esfiha-food-pizza-1968008/",
+    "author": "robertokabana",
+    "license": "Pixabay Content License (free commercial use)",
+    "downloaded": "2026-12-15"
+  },
+  {
+    "file": "assets/stock/img/hero-coxinha.webp",
+    "provider": "pixabay",
+    "id": "4161592",
+    "source": "https://pixabay.com/photos/coxinha-salted-party-food-chicken-4161592/",
+    "author": "riquebeze",
+    "license": "Pixabay Content License (free commercial use)",
+    "downloaded": "2026-12-15"
+  },
+  {
+    "file": "assets/stock/img/hero-pao-de-queijo.webp",
+    "provider": "pixabay",
+    "id": "10148718",
+    "source": "https://pixabay.com/photos/bread-brazilian-food-basket-warm-10148718/",
+    "author": "Vilkasss",
+    "license": "Pixabay Content License (free commercial use)",
+    "downloaded": "2026-12-15"
+  },
+  {
+    "file": "assets/stock/img/hero-cafe.webp",
+    "provider": "pixabay",
+    "id": "1866758",
+    "source": "https://pixabay.com/photos/caffeine-coffee-cup-coffee-cup-1866758/",
+    "author": "Pexels",
+    "license": "Pixabay Content License (free commercial use)",
+    "downloaded": "2026-12-15"
+  }
+]

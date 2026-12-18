@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Imprimir cardápio e QR Codes · Bom Gosto</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="../assets/img/logo-bomgosto.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,800;9..144,900&family=Barlow:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--wine:#8c1230;--wine-d:#5e0a1f;--red:#c8102e;--yel:#f4b400;--paper:#fffaf3;--ink:#2a1a1d;--ink2:#6a5559;--line:#e3d2c4;--fd:"Fraunces",Georgia,serif;--fb:"Barlow",system-ui,sans-serif}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;font:500 1rem/1.4 var(--fb);color:var(--ink);background:#d9d2cb}
+img{display:block;max-width:100%}h1,h2,h3,p{margin:0}
+/* painel de controle (não imprime) */
+.ctl{position:sticky;top:0;z-index:5;background:var(--wine-d);color:#fff;padding:14px clamp(14px,3vw,40px);display:flex;flex-wrap:wrap;gap:12px 20px;align-items:end}
+.ctl h1{font:900 1.3rem/1 var(--fd);margin-right:auto;align-self:center}
+.ctl label{display:grid;gap:4px;font-size:.8rem;font-weight:700;letter-spacing:.03em}
+.ctl input{font:inherit;font-size:.95rem;padding:9px 10px;border-radius:10px;border:0;min-width:0}
+.ctl input[type=url]{width:min(420px,70vw)}.ctl input[type=number]{width:90px}
+.ctl button{font:inherit;font-weight:800;border:0;border-radius:10px;padding:11px 18px;background:var(--yel);color:var(--ink);cursor:pointer}
+.ctl p{flex-basis:100%;font-size:.82rem;opacity:.8}
+.links{padding:24px clamp(14px,3vw,40px) 0}
+.links h2{font:900 1.4rem/1.1 var(--fd);color:var(--wine)}
+.links>p{color:#4a3a3d;margin:4px 0 12px}
+.links__grid{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
+.lk{background:#fff;border-radius:14px;padding:12px 14px;display:grid;gap:6px}
+.lk b{color:var(--wine)}.lk small{color:var(--ink2)}
+.lk div{display:flex;gap:8px}.lk input{flex:1;min-width:0;font:inherit;font-size:.85rem;padding:8px;border:1px solid var(--line);border-radius:8px;background:var(--paper)}
+.lk button{font:inherit;font-weight:700;border:0;border-radius:8px;padding:8px 12px;background:var(--wine);color:#fff;cursor:pointer}
+@media print{.links{display:none}}
+.sheets{display:flex;flex-wrap:wrap;gap:40px 28px;justify-content:center;padding:40px clamp(14px,3vw,40px) 60px}
+.sheet{width:210mm;height:297mm;background:var(--paper);box-shadow:0 10px 30px -12px rgba(0,0,0,.35);position:relative;overflow:hidden}
+.sheet>*{position:absolute;inset:0}
+.tag{position:absolute;top:-24px;left:0;font-size:.8rem;font-weight:700;color:#4a3a3d}
+.sheets>div{position:relative}
+/* cardápio A4 */
+.a4{padding:11mm 12mm 10mm;display:flex;flex-direction:column;font-size:9pt}
+.a4 header{display:flex;align-items:center;gap:5mm;border-bottom:2.5px solid var(--wine);padding-bottom:4mm}
+.a4 header img{width:20mm;height:22mm;object-fit:cover;border-radius:4mm}
+.a4 header h2{font:900 26pt/1 var(--fd);color:var(--wine)}
+.a4 header h2 span{color:var(--red)}
+.a4 header p{color:var(--ink2);font-weight:600}
+.a4 header .hr{margin-left:auto;text-align:right;font-weight:700;color:var(--wine)}
+.cols{columns:3;column-gap:7mm;column-fill:balance;margin-top:5mm;flex:1;min-height:0}
+.blk{break-inside:avoid;margin-bottom:4.5mm}
+.blk h3{font:800 13pt/1 var(--fd);color:#fff;background:var(--wine);display:inline-block;padding:1.6mm 3.5mm;border-radius:2mm;margin-bottom:2mm}
+.ln{display:flex;align-items:baseline;gap:2mm;padding:1.05mm 0}
+.ln span:first-child{font-weight:600}
+.ln small{color:var(--ink2);font-weight:500}
+.ln i{flex:1;border-bottom:1.5px dotted #c9b3a3;transform:translateY(-1mm)}
+.ln b{white-space:nowrap;color:var(--wine)}
+.a4 footer{display:grid;grid-template-columns:30mm 1fr auto;gap:5mm;align-items:center;border-top:2.5px solid var(--wine);padding-top:4mm}
+.a4 footer svg{width:30mm;height:30mm}
+.a4 footer b{font:900 14pt/1.1 var(--fd);color:var(--wine);display:block}
+.a4 footer .cr{font-size:7.5pt;color:var(--ink2);text-align:right}
+/* displays de mesa: 4 por folha (A6) */
+.tents{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;height:100%}
+.tent{border:1px dashed #cdbcae;padding:8mm 7mm;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:3.5mm;background:radial-gradient(90% 50% at 50% 0%,#fde9b3 0%,transparent 70%)}
+.tent .lg{display:flex;align-items:center;gap:2.5mm}
+.tent .lg img{width:10mm;height:11mm;object-fit:cover;border-radius:2mm}
+.tent .lg b{font:900 14pt/1 var(--fd);color:var(--wine)}
+.tent h3{font:900 21pt/1.02 var(--fd);color:var(--ink)}
+.tent h3 span{color:var(--red)}
+.tent svg{width:58mm;height:58mm}
+.tent .mesa{background:var(--wine);color:#fff;border-radius:3mm;padding:2mm 7mm;font-weight:800;font-size:15pt;letter-spacing:.06em}
+.tent ol{list-style:none;padding:0;margin:0;display:flex;gap:3.5mm;font-size:8.6pt;font-weight:600;color:var(--ink2)}
+.tent ol li b{display:inline-grid;place-items:center;width:4.2mm;height:4.2mm;border-radius:50%;background:var(--yel);color:var(--ink);font-size:7pt;margin-right:1mm}
+/* adesivos */
+.stk{display:grid;grid-template-columns:repeat(2,1fr);grid-auto-rows:1fr;gap:6mm;padding:10mm;height:100%}
+.st{border-radius:50%;aspect-ratio:1;align-self:center;background:var(--wine);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2mm;text-align:center;padding:9mm}
+.st svg{width:38mm;height:38mm;border-radius:3mm}
+.st b{font:900 13pt/1 var(--fd);color:var(--yel)}
+.st span{font-size:8.5pt;font-weight:600}
+.st.alt{background:var(--yel);color:var(--ink)}.st.alt b{color:var(--wine)}
+@page{size:A4;margin:0}
+@media print{
+  body{background:#fff}.ctl,.tag{display:none}
+  .sheets{display:block;padding:0}.sheets>div{break-after:page}
+  .sheet{box-shadow:none;zoom:1!important}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style>
+</head>
+<body>
+<form class="ctl" id="ctl" onsubmit="return false">
+  <h1>Imprimir cardápio e QR Codes</h1>
+  <label>Endereço do site (depois de publicado)<input type="url" id="url" placeholder="https://..."></label>
+  <label>Mesas<input type="number" id="mesas" min="1" max="60" value="8"></label>
+  <button type="button" id="print">Imprimir / salvar PDF</button>
+  <p>Cada plaquinha abre o site já com o número da mesa. Antes de imprimir, troque o endereço pelo link publicado e teste cada QR com o celular.</p>
+</form>
+<section class="links" aria-labelledby="lt">
+  <h2 id="lt">Um link para cada canal</h2>
+  <p>É o mesmo site. A diferença é só o final do link: ele diz no pedido de onde o cliente veio.</p>
+  <div class="links__grid" id="links"></div>
+</section>
+<div class="sheets" id="sheets"></div>
+
+<script src="../js/cardapio.js"></script>
+<script src="../js/qrcode.js"></script>
+<script src="../js/core.js"></script>
+<script>
+(() => {
+  const { CATS, MENU, money, esc, qrSVG, siteURL } = BGCore;
+  const $ = (s) => document.querySelector(s);
+  $("#url").value = siteURL("");
+  const base = () => { let u = $("#url").value.trim() || siteURL(""); if (!u.endsWith("/")) u += "/"; return u; };
+  const logo = "../assets/img/logo-bomgosto.jpg";
+
+  const lines = (it) => it.opts
+    ? it.opts.map((o) => `<div class="ln"><span>${esc(it.name)} <small>${esc(o.label)}</small></span><i></i><b>${money(o.price)}</b></div>`).join("")
+    : `<div class="ln"><span>${esc(it.name)}${it.sub ? ` <small>${esc(it.sub)}</small>` : ""}</span><i></i><b>${money(it.price)}</b></div>`;
+
+  const render = () => {
+    const u = base(), n = Math.max(1, Math.min(60, +$("#mesas").value || 1));
+    const menuA4 = `<div><span class="tag">Cardápio A4 (balcão, parede ou mesa)</span><section class="sheet"><div class="a4">
+      <header><img src="${logo}" alt=""><div><h2>Bom <span>Gosto</span></h2><p>Lanchonete &amp; Restaurante · BR-316, Km 115 · Vila Jeju</p></div><p class="hr">Lanchonete 05:00–22:00<br>Almoço 11:00–14:30</p></header>
+      <div class="cols">${CATS.map((c) => `<div class="blk"><h3>${c.name}</h3>${MENU.filter((m) => m.cat === c.id).map(lines).join("")}</div>`).join("")}
+        <div class="blk"><h3>Almoço self-service</h3><div class="ln"><span>Comida caseira, todos os dias</span><i></i><b>R$ 75,00/kg</b></div></div></div>
+      <footer>${qrSVG(u + "?origem=folheto", { dark: "#5e0a1f", light: "#fffaf3", margin: 0 })}<div><b>Peça pelo celular</b>Aponte a câmera: o pedido vai pronto pelo WhatsApp.<br>(91) 99602-2940 · @bomgostoofc_</div><p class="cr">Site feito por EngenhoSoft</p></footer>
+    </div></section></div>`;
+
+    let tents = "";
+    for (let p = 0; p < Math.ceil(n / 4); p++) {
+      let cells = "";
+      for (let k = 1; k <= 4; k++) {
+        const m = p * 4 + k;
+        cells += m > n ? `<div class="tent"></div>` : `<div class="tent"><div class="lg"><img src="${logo}" alt=""><b>Bom Gosto</b></div><h3>Peça daqui <span>da mesa</span></h3>
+          ${qrSVG(`${u}?mesa=${m}`, { margin: 0, light: "#fffaf3" })}<span class="mesa">MESA ${m}</span>
+          <ol><li><b>1</b>Aponte a câmera</li><li><b>2</b>Escolha</li><li><b>3</b>Envie</li></ol></div>`;
+      }
+      tents += `<div><span class="tag">Plaquinhas de mesa · folha ${p + 1} (recorte nas linhas)</span><section class="sheet"><div class="tents">${cells}</div></section></div>`;
+    }
+
+    const stickers = `<div><span class="tag">Adesivos redondos (balcão, sacola, vidro do carro)</span><section class="sheet"><div class="stk">
+      ${[0, 1, 2, 3].map((i) => `<div class="st${i % 3 ? "" : " alt"}">${qrSVG(u + "?origem=sacola", { margin: 1 })}<b>${i % 2 ? "Cardápio na mão" : "Peça de novo"}</b><span>${i % 2 ? "Aponte a câmera e peça pelo WhatsApp" : "Entrega ou retirada pelo WhatsApp"}</span></div>`).join("")}
+    </div></section></div>`;
+
+    $("#sheets").innerHTML = menuA4 + tents + stickers;
+    const L = [["Bio do Instagram", "?origem=instagram", "Cole em Editar perfil › Links"], ["Perfil do Google", "?origem=google", "Campo Site no Perfil da Empresa"],
+      ["WhatsApp (status, mensagem, catálogo)", "?origem=whatsapp", "Mande para clientes e ponha no status"], ["Mesa (exemplo: mesa 5)", "?mesa=5", "Já vai nas plaquinhas abaixo"],
+      ["Painel da TV", "tv/", "Abra na TV do balcão e aperte Tela cheia"]];
+    $("#links").innerHTML = L.map(([t, p, d]) => `<div class="lk"><b>${t}</b><small>${d}</small><div><input readonly value="${esc(u + p)}" aria-label="Link ${esc(t)}"><button type="button" data-copy>Copiar</button></div></div>`).join("");
+  };
+  $("#url").addEventListener("change", () => { render(); fit(); });
+  $("#mesas").addEventListener("input", () => { render(); fit(); });
+  $("#print").onclick = () => print();
+  document.addEventListener("click", (e) => { const b = e.target.closest("[data-copy]"); if (!b) return; const i = b.previousElementSibling; i.select(); navigator.clipboard?.writeText(i.value).then(() => { b.textContent = "Copiado"; setTimeout(() => { b.textContent = "Copiar"; }, 1500); }, () => document.execCommand("copy")); });
+  render();
+  // no celular, encolhe as folhas para caber na tela (a impressão sai em tamanho real)
+  const fit = () => { const z = Math.min(1, (innerWidth - 28) / 794); document.querySelectorAll(".sheet").forEach((s) => { s.style.zoom = z; }); };
+  fit(); addEventListener("resize", fit);
+})();
+</script>
+</body>
+</html>

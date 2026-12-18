@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Bom Gosto · Lanchonete e Restaurante · BR-316, Km 115 · Santa Maria do Pará</title>
+  <meta name="description" content="Lanchonete e Restaurante Bom Gosto, sua parada obrigatória na BR-316, Km 115, Vila Jeju, Santa Maria do Pará. Café da manhã desde as 5h, salgados, sopas, farofa de carne e almoço self-service. Peça pelo WhatsApp.">
+  <meta name="theme-color" content="#8c1230">
+  <meta property="og:title" content="Bom Gosto · Lanchonete e Restaurante">
+  <meta property="og:description" content="Gostoso é na Bom Gosto! Cardápio com fotos e pedido pelo WhatsApp. BR-316, Km 115.">
+  <meta property="og:image" content="assets/stock/img/hero-coxinha.webp">
+  <link rel="icon" href="assets/img/logo-bomgosto.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,800;9..144,900&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Lanchonete e Restaurante Bom Gosto",
+    "slogan": "Gostoso é na Bom Gosto!",
+    "telephone": "+55 91 99602-2940",
+    "priceRange": "R$ 20–40",
+    "servesCuisine": ["Paraense", "Lanches", "Café da manhã"],
+    "acceptsReservations": true,
+    "paymentAccepted": "Cartão de crédito, cartão de débito, pagamento por aproximação",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "BR-316, Km 115, s/n, Vila Jeju",
+      "addressLocality": "Santa Maria do Pará",
+      "addressRegion": "PA",
+      "postalCode": "68738-000",
+      "addressCountry": "BR"
+    },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"], "opens": "05:00", "closes": "22:00" }
+    ],
+    "sameAs": ["https://www.instagram.com/bomgostoofc_/"]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#cardapio">Pular para o cardápio</a>
+
+  <!-- ===== Topo ===== -->
+  <header class="top">
+    <div class="frame top__inner">
+      <a class="top__brand" href="#inicio" aria-label="Bom Gosto, início">
+        <img src="assets/img/logo-bomgosto.jpg" alt="" width="40" height="45">
+        <span>Bom Gosto</span>
+      </a>
+      <nav class="top__nav" aria-label="Principal">
+        <a href="#cardapio">Cardápio</a>
+        <a href="#almoco">Almoço</a>
+        <a href="#conveniencia">Conveniência</a>
+        <a href="#casa">A casa</a>
+        <a href="#local">Como chegar</a>
+      </nav>
+      <a class="top__ig" href="https://www.instagram.com/bomgostoofc_/" target="_blank" rel="noopener" aria-label="Instagram @bomgostoofc_">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10Zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4ZM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4ZM21.9 7.6c-.1-1.6-.4-3-1.6-4.1C19.2 2.3 17.8 2 16.2 2 14.6 1.9 9.4 1.9 7.8 2c-1.6.1-3 .4-4.2 1.6C2.4 4.7 2.1 6 2 7.6 1.9 9.3 1.9 14.6 2 16.3c.1 1.6.4 3 1.6 4.1 1.2 1.2 2.6 1.5 4.2 1.6 1.6.1 6.9.1 8.5 0 1.6-.1 3-.4 4.1-1.6 1.2-1.2 1.5-2.5 1.6-4.1.1-1.7.1-7 0-8.7Zm-2.1 10.5a3.3 3.3 0 0 1-1.9 1.9c-1.3.5-4.4.4-5.9.4s-4.6.1-5.9-.4a3.3 3.3 0 0 1-1.9-1.9c-.5-1.3-.4-4.4-.4-5.9s-.1-4.6.4-5.9A3.3 3.3 0 0 1 6.1 4.4c1.3-.5 4.4-.4 5.9-.4s4.6-.1 5.9.4a3.3 3.3 0 0 1 1.9 1.9c.5 1.3.4 4.4.4 5.9s.1 4.6-.4 5.9Z"/></svg>
+      </a>
+    </div>
+  </header>
+
+  <!-- Aparece só quando o cliente entra pelo QR da mesa (?mesa=5) -->
+  <div class="mesa-bar" id="mesa-bar" hidden>
+    <div class="frame mesa-bar__inner">
+      <p><b>Mesa <span data-mesa-n></span></b><span>Escolha, envie e a gente leva até você.</span></p>
+      <div class="mesa-bar__btns">
+        <button type="button" class="btn btn--yellow" data-mesa-act="atendente">Chamar atendente</button>
+        <button type="button" class="btn btn--ghost" data-mesa-act="conta">Pedir a conta</button>
+        <button type="button" class="mesa-bar__out" data-mesa-act="sair">Não estou na mesa</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== Capa ===== -->
+  <section class="hero" id="inicio" aria-labelledby="hero-title">
+    <div class="frame hero__grid">
+      <div class="hero__text">
+        <div class="hero__brand">
+          <img class="hero__logo" src="assets/img/logo-bomgosto.jpg" alt="Logo Bom Gosto: Lanchonete e Restaurante" width="796" height="887">
+          <p class="hero__kicker">Lanchonete &amp; Restaurante<span>BR-316, Km 115 · Vila Jeju</span></p>
+        </div>
+        <h1 id="hero-title">Gostoso é na <span>Bom Gosto!</span></h1>
+        <p class="hero__lead">Sua parada obrigatória na BR-316. Café da manhã desde as 5h, salgados, sopas, a farofa de carne da casa e almoço self-service todos os dias.</p>
+        <p class="status" data-status aria-live="polite">Conferindo horário…</p>
+        <div class="hero__actions">
+          <a class="btn btn--yellow" href="#cardapio">Ver cardápio e pedir</a>
+          <a class="btn btn--wa" href="https://wa.me/5591996022940?text=Ol%C3%A1%2C%20Bom%20Gosto!" target="_blank" rel="noopener">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.4-.3Z"/></svg>
+            WhatsApp
+          </a>
+        </div>
+        <nav class="quick" aria-label="Atalhos">
+          <a href="https://wa.me/5591996022940?text=Ol%C3%A1%2C%20Bom%20Gosto!%20Qual%20%C3%A9%20o%20card%C3%A1pio%20do%20almo%C3%A7o%20hoje%3F" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3v8a3 3 0 0 0 6 0V3M10 3v18M17 3c-2 2-2 6 0 8v10"/></svg>Almoço de hoje</a>
+          <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Lanchonete%20e%20Restaurante%20Bom%20Gosto%2C%20BR-316%20Km%20115%2C%20Vila%20Jeju%2C%20Santa%20Maria%20do%20Par%C3%A1%20-%20PA" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Como chegar</a>
+          <a href="tel:+5591996022940"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-3 2a12 12 0 0 0 6 6l2-3 5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2"/></svg>Ligar</a>
+          <a href="https://www.instagram.com/bomgostoofc_/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg>Instagram</a>
+        </nav>
+      </div>
+      <div class="hero__pics">
+        <img class="p1" src="assets/stock/img/hero-coxinha.webp" alt="Coxinha dourada" width="1400" height="933" fetchpriority="high">
+        <img class="p2" src="assets/stock/img/hero-pao-de-queijo.webp" alt="Pães de queijo quentinhos" width="1000" height="667">
+        <img class="p3" src="assets/stock/img/hero-cafe.webp" alt="Café com leite" width="1000" height="667">
+      </div>
+    </div>
+  </section>
+
+  <section class="facts" aria-label="Horários e endereço">
+    <dl class="frame facts__grid">
+      <div><dt>Lanchonete</dt><dd>05:00 às 22:00</dd></div>
+      <div><dt>Restaurante</dt><dd>11:00 às 14:30</dd></div>
+      <div><dt>Avaliação no Google</dt><dd>★ 4,3 <small>(3.009 avaliações)</small></dd></div>
+      <div><dt>Endereço</dt><dd>BR-316, Km 115 – Vila Jeju, Santa Maria do Pará</dd></div>
+    </dl>
+  </section>
+
+  <div class="layout frame">
+    <nav class="tabs" aria-label="Seções do cardápio">
+      <div class="tabs__inner">
+        <a href="#combos">Combos</a>
+        <a href="#salgados">Salgados e lanches</a>
+        <a href="#geladas">Bebidas geladas</a>
+        <a href="#quentes">Bebidas quentes</a>
+        <a href="#caldos">Sopas e caldos</a>
+        <a href="#doces">Doces</a>
+        <a href="#almoco">Almoço</a>
+        <a href="#conveniencia">Conveniência</a>
+      </div>
+    </nav>
+    <main id="cardapio">
+      <section class="menu" aria-labelledby="menu-title">
+        <div class="menu__head">
+          <h2 id="menu-title" class="h2">Cardápio</h2>
+          <label class="search">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 2a8 8 0 1 0 4.9 14.3l5.4 5.4 1.4-1.4-5.4-5.4A8 8 0 0 0 10 2Zm0 2a6 6 0 1 1 0 12 6 6 0 0 1 0-12Z"/></svg>
+            <span class="sr-only">Buscar no cardápio</span>
+            <input id="search" type="search" placeholder="Buscar: coxinha, suco, caldo…" autocomplete="off">
+          </label>
+        </div>
+        <div id="menu-cats"></div>
+        <p class="search-empty" id="search-empty" hidden>Não achamos esse item. Pergunte pra gente no WhatsApp: todo dia sai coisa nova.</p>
+      </section>
+
+    </main>
+
+    <!-- ===== Sacola ===== -->
+    <div class="backdrop" id="backdrop" hidden></div>
+    <aside class="cart" id="cart" aria-labelledby="cart-title">
+      <div class="cart__head">
+        <h2 id="cart-title">Seu pedido <span class="cart__count" id="cart-count" hidden></span></h2>
+        <button class="cart__close" id="cart-close" type="button" aria-label="Fechar pedido">×</button>
+      </div>
+
+      <div class="cart__empty" id="cart-empty">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M10 16h28l-3 24H13L10 16Zm7 0v-3a7 7 0 0 1 14 0v3"/></svg>
+        <p><b>Sua sacola está vazia</b><br>Escolha no cardápio e toque em <b>Adicionar</b>.</p>
+      </div>
+
+      <div id="cart-filled" hidden>
+        <ul class="cart__list" id="cart-list"></ul>
+        <div class="cart__total"><span>Subtotal</span><strong id="cart-total">R$ 0,00</strong></div>
+
+        <form class="order" id="order" novalidate>
+          <fieldset class="step step--mesa" id="step-mesa" hidden>
+            <legend><span>1</span> Na sua mesa</legend>
+            <p class="mesa-note">Você está na <b>mesa <span data-mesa-n></span></b>. A gente leva o pedido até você e você paga no caixa.</p>
+          </fieldset>
+          <fieldset class="step" id="step-receber">
+            <legend><span>1</span> Como quer receber?</legend>
+            <div class="seg">
+              <label><input type="radio" name="modo" value="retirada"><span>Retirar no balcão</span></label>
+              <label><input type="radio" name="modo" value="entrega"><span>Entrega</span></label>
+            </div>
+            <label class="field" id="field-endereco" hidden>
+              <span>Endereço de entrega</span>
+              <textarea name="endereco" id="endereco" rows="2" autocomplete="street-address" maxlength="200" placeholder="Rua, número, bairro e ponto de referência"></textarea>
+              <small>A gente te passa a taxa de entrega no WhatsApp.</small>
+            </label>
+          </fieldset>
+
+          <fieldset class="step" id="step-pagar">
+            <legend><span>2</span> Como vai pagar?</legend>
+            <div class="seg seg--3">
+              <label><input type="radio" name="pag" value="cartao"><span>Cartão<small>maquininha</small></span></label>
+              <label><input type="radio" name="pag" value="pix"><span>Pix</span></label>
+              <label><input type="radio" name="pag" value="dinheiro"><span>Dinheiro</span></label>
+            </div>
+            <label class="field" id="field-troco" hidden>
+              <span>Troco para quanto? <i>(opcional)</i></span>
+              <input type="text" name="troco" id="troco" inputmode="decimal" maxlength="12" placeholder="Ex.: R$ 50">
+            </label>
+          </fieldset>
+
+          <fieldset class="step">
+            <legend><span id="dados-n">3</span> Seus dados</legend>
+            <label class="field">
+              <span>Seu nome <i id="nome-opc" hidden>(opcional)</i></span>
+              <input type="text" name="nome" id="nome" autocomplete="name" maxlength="60" required>
+            </label>
+            <label class="field">
+              <span>Observações <i>(opcional)</i></span>
+              <textarea name="obs" id="obs" rows="2" maxlength="200" placeholder="Ex.: sem cebola, suco sem açúcar"></textarea>
+            </label>
+          </fieldset>
+
+          <p class="order__error" id="order-error" role="alert"></p>
+          <button class="btn btn--wa btn--block" type="submit" id="send">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Z"/></svg>
+            Enviar pedido no WhatsApp
+          </button>
+          <p class="order__hint" id="order-hint">Seu pedido abre no WhatsApp já escrito. É só enviar: a gente responde com o tempo de preparo.</p>
+        </form>
+      </div>
+    </aside>
+  </div>
+
+  <div class="bands">
+    <!-- Almoço -->
+    <section id="almoco" class="band band--almoco" aria-labelledby="almoco-title">
+      <div class="almoco__pics">
+        <img src="assets/stock/img/almoco-buffet.webp" alt="Buffet self-service com pratos quentes" loading="lazy" width="1000" height="667">
+        <img src="assets/stock/img/almoco-cubas.webp" alt="Cubas do buffet com comida caseira" loading="lazy" width="1000" height="667">
+      </div>
+      <div class="almoco__txt">
+        <p class="eyebrow">Restaurante · 11:00 às 14:30</p>
+        <h2 id="almoco-title" class="h2">Venha almoçar com a gente!</h2>
+        <p>Self-service com comida caseira: saladas, arroz, macarrão, carnes e a farofa da casa. Você monta o prato do seu jeito e paga pelo peso.</p>
+        <p class="almoco__price"><b>R$ 75,00</b> o quilo</p>
+        <div class="row-btns">
+          <a class="btn btn--red" target="_blank" rel="noopener" href="https://wa.me/5591996022940?text=Ol%C3%A1%2C%20Bom%20Gosto!%20Qual%20%C3%A9%20o%20card%C3%A1pio%20do%20almo%C3%A7o%20hoje%3F">Ver o almoço de hoje</a>
+          <a class="btn btn--line" target="_blank" rel="noopener" href="https://wa.me/5591996022940?text=Ol%C3%A1%2C%20Bom%20Gosto!%20Quero%20reservar%20uma%20mesa%20para%20o%20almo%C3%A7o.">Reservar mesa</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Conveniência -->
+    <section id="conveniencia" class="band" aria-labelledby="conv-title">
+      <div class="block__head">
+        <p class="eyebrow">Para levar na viagem</p>
+        <h2 id="conv-title" class="h2">Conveniência</h2>
+        <p>Bebidas geladas, energéticos, castanha-do-pará, molhos de pimenta, mel e doces regionais. Os produtos mudam: pergunte o que tem hoje e inclua no pedido.</p>
+      </div>
+      <div class="conv">
+        <figure><img src="assets/img/conveniencia.jpg" alt="Prateleiras da conveniência Bom Gosto" loading="lazy" width="1000" height="770"><figcaption>A loja</figcaption></figure>
+        <figure><img src="assets/stock/img/castanha.webp" alt="Castanha-do-pará" loading="lazy" width="800" height="533"><figcaption>Castanha-do-pará</figcaption></figure>
+        <figure><img src="assets/img/conv-pringles.jpg" alt="Batatas Pringles na prateleira" loading="lazy" width="900" height="842"><figcaption>Petiscos</figcaption></figure>
+      </div>
+      <a class="btn btn--line" target="_blank" rel="noopener" href="https://wa.me/5591996022940?text=Ol%C3%A1%2C%20Bom%20Gosto!%20O%20que%20tem%20hoje%20na%20conveni%C3%AAncia%3F">Perguntar o que tem hoje</a>
+    </section>
+
+    <!-- A casa -->
+    <section id="casa" class="band" aria-labelledby="casa-title">
+      <div class="block__head">
+        <p class="eyebrow">Parada certa entre Belém e Salinas</p>
+        <h2 id="casa-title" class="h2">A casa</h2>
+        <p>Lanchonete, restaurante e conveniência num lugar amplo, limpo e arejado, na beira da BR-316, em Vila Jeju.</p>
+      </div>
+      <ul class="perks">
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"/></svg>Salão climatizado</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V3h8a5 5 0 0 1 0 10H5"/></svg>Estacionamento grátis</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="4" r="2"/><path d="M12 7v6h5l2 6M12 10H8M9 21a5 5 0 1 1 3-9"/></svg>Acessível para cadeirantes</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3v8a5 5 0 0 0 10 0V3M5 21h14"/></svg>Banheiros limpos e fraldário</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 14s1.5 2 4 2 4-2 4-2M9 9h.01M15 9h.01"/></svg>Espaço infantil</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Aceita reservas</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h4"/></svg>Crédito, débito e aproximação</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h13v10H3zM16 10h4l1 3v4h-5M7 20a2 2 0 1 0 0-4 2 2 0 0 0 0 4ZM18 20a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z"/></svg>Local, retirada e entrega</li>
+      </ul>
+      <div class="insta">
+        <img src="assets/img/salao-limpo.jpg" alt="Salão do Bom Gosto, amplo e climatizado" loading="lazy" width="504" height="500">
+        <img src="assets/img/balcao.jpg" alt="Balcão e vitrine da lanchonete" loading="lazy" width="800" height="600">
+      </div>
+      <a class="btn btn--line" href="https://www.instagram.com/bomgostoofc_/" target="_blank" rel="noopener">Seguir @bomgostoofc_ no Instagram</a>
+    </section>
+
+    <!-- Como chegar -->
+    <section id="local" class="band" aria-labelledby="local-title">
+      <div class="block__head">
+        <p class="eyebrow">BR-316, Km 115</p>
+        <h2 id="local-title" class="h2">Como chegar</h2>
+      </div>
+      <div class="local">
+        <div class="map">
+          <iframe title="Mapa: Bom Gosto, BR-316 Km 115, Vila Jeju, Santa Maria do Pará" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=Lanchonete%20e%20Restaurante%20Bom%20Gosto%2C%20BR-316%20Km%20115%2C%20Vila%20Jeju%2C%20Santa%20Maria%20do%20Par%C3%A1&amp;z=15&amp;output=embed"></iframe>
+        </div>
+        <div class="local__info">
+          <address>
+            <b>Lanchonete e Restaurante Bom Gosto</b><br>
+            BR-316, Km 115, s/n – Vila Jeju<br>
+            Santa Maria do Pará – PA<br>
+            <span class="nw">CEP 68738-000</span>
+          </address>
+          <p><b>Telefone e WhatsApp</b><br><a href="tel:+5591996022940">(91) 99602-2940</a></p>
+          <div class="row-btns">
+            <a class="btn btn--red" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&amp;destination=Lanchonete%20e%20Restaurante%20Bom%20Gosto%2C%20BR-316%20Km%20115%2C%20Vila%20Jeju%2C%20Santa%20Maria%20do%20Par%C3%A1%20-%20PA">Abrir rota no mapa</a>
+            <a class="btn btn--line" href="tel:+5591996022940">Ligar (91) 99602-2940</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+  </div>
+
+  <!-- Ficha do produto -->
+  <dialog class="pd" id="pd" aria-labelledby="pd-t">
+    <div class="pd__in">
+      <div class="pd__ph">
+        <img id="pd-img" src="assets/img/logo-bomgosto.jpg" alt="" width="800" height="600" loading="lazy">
+        <span class="badge" id="pd-badge" hidden>Mais pedido</span>
+        <button type="button" class="pd__x" id="pd-close" aria-label="Fechar">×</button>
+      </div>
+      <div class="pd__b">
+        <h2 id="pd-t"></h2>
+        <p id="pd-sub"></p>
+        <fieldset class="pd__opts" id="pd-opts" hidden></fieldset>
+        <label class="field"><span>Alguma observação? <i>(opcional)</i></span>
+          <textarea id="pd-obs" rows="2" maxlength="120" placeholder="Ex.: bem quentinho, sem açúcar"></textarea></label>
+      </div>
+      <div class="pd__ft">
+        <span class="qty"><button type="button" data-pdq="-1" aria-label="Tirar um">−</button><output id="pd-q">1</output><button type="button" data-pdq="1" aria-label="Pôr mais um">+</button></span>
+        <button type="button" class="btn btn--red pd__add" id="pd-add">Adicionar <span id="pd-total"></span></button>
+      </div>
+    </div>
+  </dialog>
+
+  <button class="cartbar" id="cartbar" type="button" aria-controls="cart" aria-expanded="false" hidden>
+    <span class="cartbar__count" id="cartbar-count">0 itens</span>
+    <span class="cartbar__label">Ver pedido</span>
+    <span class="cartbar__total" id="cartbar-total">R$ 0,00</span>
+  </button>
+
+  <footer class="foot">
+    <div class="frame foot__inner">
+      <div class="foot__brand">
+        <img src="assets/img/logo-bomgosto.jpg" alt="" width="72" height="80" loading="lazy">
+        <p><b>Bom Gosto</b><br>Gostoso é na Bom Gosto!</p>
+      </div>
+      <p><b>Endereço</b><br>BR-316, Km 115, s/n – Vila Jeju<br>Santa Maria do Pará – PA<br><span class="nw">CEP 68738-000</span></p>
+      <p><b>Contato</b><br><a href="tel:+5591996022940">(91) 99602-2940</a><br><a href="https://www.instagram.com/bomgostoofc_/" target="_blank" rel="noopener">@bomgostoofc_</a></p>
+      <p><b>Horário</b><br>Lanchonete 05:00 às 22:00<br>Restaurante 11:00 às 14:30<br>Todos os dias</p>
+      <p class="foot__tools"><b>Para a lanchonete</b><br><a href="tv/">Painel para a TV do balcão</a><br><a href="imprimir/">Imprimir cardápio e QR Codes</a></p>
+      <p class="foot__credit">Site feito por <b>EngenhoSoft</b></p>
+    </div>
+  </footer>
+
+  <script src="js/cardapio.js" defer></script>
+  <script src="app.js" defer></script>
+</body>
+</html>

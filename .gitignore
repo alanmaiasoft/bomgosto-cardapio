@@ -1,0 +1,14 @@
+# Publica só o site; o resto fica só no computador
+/*
+!/.gitignore
+!/index.html
+!/app.js
+!/styles.css
+!/js/
+!/tv/
+!/imprimir/
+!/assets/
+/assets/*
+!/assets/img/
+!/assets/stock/
+!/assets/SOURCES.json
